@@ -13,11 +13,29 @@
   a { display: inline-block; padding: .85rem 1.35rem; border-radius: .4rem; background: #a3203a; color: white; font-weight: 700; text-decoration: none; }
   a:hover, a:focus-visible { background: #bc2c4a; outline: 2px solid #fff; outline-offset: 3px; }
   p { color: #d5c6cf; line-height: 1.55; }
+  details { margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid #483943; text-align: left; line-height: 1.5; }
+  summary { cursor: pointer; font-weight: 650; color: #ffe0ae; }
+  ol { padding-left: 1.35rem; }
+  li { margin: .65rem 0; }
+  code { font-size: 1em; color: #ffe0ae; }
 </style>
 <main>
   <img src="sequoia-wordmark.png" alt="Sequoia">
   <h1>Play Sequoia on Windows</h1>
   <a href="https://github.com/bradcovistole/Sequoia-Downloads/releases/latest/download/Sequoia.exe">Download Sequoia</a>
   <p>Open Sequoia.exe to install. Then open Sequoia from your desktop and log in.</p>
+  <details>
+    <summary>Already installed but the game won’t open?</summary>
+    <p>If Sequoia stopped opening after an update or says it could not move your settings, try this once. You do not need to reinstall.</p>
+    <ol>
+      <li>Close Sequoia. If it is still running in the background, restart Windows.</li>
+      <li>Right-click the Sequoia desktop shortcut and choose <strong>Open file location</strong>.</li>
+      <li>Continue only if you see both <code>data</code> and <code>beta</code>, and <code>beta</code> contains a <code>profile</code> folder with files in it. If <code>data-hold</code> already exists, stop and contact support.</li>
+      <li>Rename only <code>data</code> to <code>data-hold</code>. Leave <code>beta</code> alone.</li>
+      <li>Use your usual desktop shortcut. Log in, then exit normally. Wait at least 30 seconds and let all Sequoia processes finish so the launcher can update.</li>
+      <li>If no new <code>data</code> folder appeared, rename <code>data-hold</code> back to <code>data</code> and open the same shortcut again. If both folders exist, stop and contact support.</li>
+    </ol>
+    <p>If the first launch fails, close Sequoia and restore the original folder name. Never merge, replace or delete a folder. If you cannot restore it safely, contact support.</p>
+  </details>
 </main>
 </html>
